@@ -1,0 +1,23 @@
+name: New use case
+description: Propose a module or solution accelerator
+labels: ["use-case", "gate: brief"]
+body:
+  - type: markdown
+    attributes:
+      value: This repository is public. Leave out customer names, subscription ids and private designs.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: services
+    attributes:
+      label: Which Azure services are involved, if you know?
+  - type: textarea
+    id: success
+    attributes:
+      label: How would you know it works?
+    validations:
+      required: true
