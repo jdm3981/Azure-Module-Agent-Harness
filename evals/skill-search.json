@@ -1,0 +1,13 @@
+[
+  {"task": "Is there already a Microsoft module for a key vault I can reuse?", "skill": "azure-verified-modules"},
+  {"task": "Compile my bicep file and fix the linter warnings", "skill": "bicep-module"},
+  {"task": "The second terraform plan still shows changes after apply", "skill": "terraform-module"},
+  {"task": "Stop a database being reachable from the public internet", "skill": "private-endpoint"},
+  {"task": "Service name resolves to a public address instead of a private one", "skill": "private-endpoint"},
+  {"task": "Create blob containers when shared keys are disabled", "skill": "storage-account"},
+  {"task": "GitHub workflow can't authenticate to Azure, subject does not match", "skill": "azure-federated-login"},
+  {"task": "Set up a service connection without storing a password", "skill": "azure-federated-login"},
+  {"task": "Add the same test step to both the GitHub and Azure DevOps yaml", "skill": "shared-pipeline-logic"},
+  {"task": "Resource groups from last night's e2e run were never deleted", "skill": "live-test-cleanup"},
+  {"task": "I worked out something reusable and want to contribute it to the library", "skill": "write-a-skill"}
+]

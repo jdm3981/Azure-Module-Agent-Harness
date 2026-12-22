@@ -1,0 +1,116 @@
+[
+  {
+    "name": "write-a-skill",
+    "description": "How to write, test and propose a new skill for the library. Use when search finds no skill for know-how that will be needed again.",
+    "tags": [
+      "authoring",
+      "new skill",
+      "contribute"
+    ],
+    "path": "skill-library/authoring/write-a-skill/SKILL.md"
+  },
+  {
+    "name": "private-endpoint",
+    "description": "Connect an Azure service privately with a private endpoint and private DNS. Use when a service must not be reachable from the public internet.",
+    "tags": [
+      "networking",
+      "private link",
+      "dns",
+      "vnet",
+      "public access"
+    ],
+    "path": "skill-library/azure/private-endpoint/SKILL.md"
+  },
+  {
+    "name": "storage-account",
+    "description": "Secure settings and common traps for an Azure Storage account. Use when a use case includes blob, file, queue or table storage.",
+    "tags": [
+      "storage",
+      "blob",
+      "file share",
+      "shared key",
+      "encryption"
+    ],
+    "path": "skill-library/azure/storage-account/SKILL.md"
+  },
+  {
+    "name": "azure-verified-modules",
+    "description": "Find, choose and reuse Azure Verified Modules (AVM) for Bicep or Terraform. Use before writing any Azure resource by hand.",
+    "tags": [
+      "avm",
+      "reuse",
+      "registry",
+      "existing module"
+    ],
+    "path": "skill-library/iac/azure-verified-modules/SKILL.md"
+  },
+  {
+    "name": "bicep-module",
+    "description": "Write and check a Bicep module: layout, parameters, linting and what-if. Use when building or fixing the Bicep half of a use case.",
+    "tags": [
+      "bicep",
+      "build",
+      "lint",
+      "what-if",
+      "parameters",
+      "authoring"
+    ],
+    "path": "skill-library/iac/bicep-module/SKILL.md"
+  },
+  {
+    "name": "terraform-module",
+    "description": "Write and check a Terraform module: layout, variables, providers, plan and terraform test. Use when building or fixing the Terraform half of a use case.",
+    "tags": [
+      "terraform",
+      "azurerm",
+      "azapi",
+      "tflint",
+      "plan",
+      "hcl",
+      "authoring"
+    ],
+    "path": "skill-library/iac/terraform-module/SKILL.md"
+  },
+  {
+    "name": "azure-federated-login",
+    "description": "Sign in to Azure from GitHub Actions or Azure DevOps without a stored password, using workload identity federation (OIDC). Use when setting up or debugging pipeline access.",
+    "tags": [
+      "oidc",
+      "github actions",
+      "azure devops",
+      "service connection",
+      "credential",
+      "secretless",
+      "authentication",
+      "login"
+    ],
+    "path": "skill-library/pipelines/azure-federated-login/SKILL.md"
+  },
+  {
+    "name": "shared-pipeline-logic",
+    "description": "Keep GitHub Actions and Azure DevOps Pipelines equivalent by putting the logic in shared scripts. Use when adding or changing a pipeline step in either system.",
+    "tags": [
+      "ci",
+      "yaml",
+      "github actions",
+      "azure pipelines",
+      "workflow",
+      "parity"
+    ],
+    "path": "skill-library/pipelines/shared-pipeline-logic/SKILL.md"
+  },
+  {
+    "name": "live-test-cleanup",
+    "description": "Deploy test resources to Azure safely and make sure they are removed. Use when running or designing live tests, or when resources are left behind.",
+    "tags": [
+      "e2e",
+      "destroy",
+      "orphaned",
+      "resource group",
+      "cost",
+      "tags",
+      "teardown"
+    ],
+    "path": "skill-library/testing/live-test-cleanup/SKILL.md"
+  }
+]
