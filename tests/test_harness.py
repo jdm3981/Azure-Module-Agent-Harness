@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "harness"))
 
+import azure_check
 import gate
 import skills
 
@@ -38,6 +39,15 @@ class SkillTests(unittest.TestCase):
     def test_search_returns_nothing_when_no_word_matches(self):
         entries = [{"name": "a", "description": "storage", "tags": [], "path": "a"}]
         self.assertEqual(skills.search(entries, "kubernetes"), [])
+
+
+class AzureCheckTests(unittest.TestCase):
+    def test_reader_is_read_only(self):
+        self.assertEqual(azure_check.write_actions([{"actions": ["*/read"], "dataActions": []}]), [])
+
+    def test_anything_more_is_reported(self):
+        permissions = [{"actions": ["*/read"]}, {"actions": ["*"], "dataActions": ["Microsoft.Storage/x/write"]}]
+        self.assertEqual(azure_check.write_actions(permissions), ["*", "Microsoft.Storage/x/write"])
 
 
 class GateTests(unittest.TestCase):
