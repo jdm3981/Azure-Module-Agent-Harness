@@ -29,6 +29,8 @@ python3 harness/check.py
 
 Skill search, gate tracking, the locked spec and the starting context limit are in place and run on every pull request.
 
-Still to come: Azure sign-in, module linting and live tests, a check that the two modules' interfaces match, and Azure DevOps Pipelines. Until live tests run in a pipeline, evidence for the prove gate is written by an agent, so an engineer should check it before release.
+Read-only sign-in to Azure needs the one-time steps in `setup/README.md`.
+
+Still to come: module linting and live tests, a check that the two modules' interfaces match, and Azure DevOps Pipelines. Until live tests run in a pipeline, evidence for the prove gate is written by an agent, so an engineer should check it before release.
 
 `AGENTS.md` holds the rules agents follow. `docs/decisions/` explains the main choices.

@@ -39,6 +39,7 @@ It prints the best matches and their paths. Read only those that fit.
 - `modules/<id>/bicep/` and `modules/<id>/terraform/`: the modules.
 - `skill-library/`: skills found by search.
 - `harness/`: the scripts. Python standard library only.
+- `setup/`: one-time steps an engineer runs in Azure.
 - `docs/decisions/`: why things are the way they are.
 
 ## Subagents
